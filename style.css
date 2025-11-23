@@ -1,0 +1,139 @@
+/* style.css */
+body {
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  background-color: #000;
+  color: #f8f3c4;
+  animation: fadeIn 1.5s ease-in-out;
+}
+
+:root {
+  --gold: #d4af37;
+  --black: #000;
+  --light: #f8f3c4;
+}
+
+/* Hero / En-tête */
+.hero {
+  background: linear-gradient(to bottom, var(--gold), #caa63b);
+  padding: 80px 20px;
+  text-align: center;
+  color: var(--black);
+  animation: slideDown 1.2s ease;
+}
+
+.title {
+  font-size: 3.5rem;
+  font-weight: bold;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  margin-top: 10px;
+}
+
+/* Sections */
+.section {
+  padding: 50px 20px;
+  max-width: 900px;
+  margin: auto;
+  animation: fadeUp 1.5s ease;
+}
+
+h2 {
+  border-left: 6px solid var(--gold);
+  padding-left: 12px;
+  margin-bottom: 25px;
+  color: var(--gold);
+}
+
+/* Résumé */
+.presentation p,
+.presentation ol {
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+/* Auteur */
+.author-content {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.author-img {
+  width: 150px;
+  border: 3px solid var(--gold);
+  border-radius: 8px;
+  animation: imagePop 1.3s ease;
+}
+
+.author-text p {
+  margin-bottom: 10px;
+}
+
+/* Couverture du livre */
+.book-cover {
+  text-align: center;
+}
+
+.cover-img {
+  width: 200px;
+  border: 3px solid var(--gold);
+  border-radius: 5px;
+  animation: imagePop 1.3s ease;
+}
+
+/* Points clés et Citations */
+ul li {
+  margin-bottom: 12px;
+}
+
+blockquote {
+  margin: 20px 0;
+  padding: 15px 20px;
+  border-left: 4px solid var(--gold);
+  background: rgba(212, 175, 55, 0.1);
+  font-style: italic;
+  animation: glow 2s infinite alternate;
+  color: #f6e9b5;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 20px;
+  background: var(--gold);
+  color: var(--black);
+  font-weight: bold;
+  margin-top: 50px;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideDown {
+  from { transform: translateY(-50px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes fadeUp {
+  from { transform: translateY(30px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes glow {
+  from { box-shadow: 0 0 5px var(--gold); }
+  to { box-shadow: 0 0 15px var(--gold); }
+}
+
+@keyframes imagePop {
+  from { transform: scale(0.8); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
